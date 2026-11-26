@@ -1,0 +1,13 @@
+# Sanal ortam ve Python ciktilari
+.venv/
+__pycache__/
+*.pyc
+
+# Kisiye ozel / calisma zamaninda olusan dosyalar
+ayarlar.json
+ayarlar.json.tmp
+goz_kaydir.log*
+
+# Model ilk calistirmada otomatik indirilir
+face_landmarker.task
+face_landmarker.task.tmp
